@@ -1,0 +1,291 @@
+body {
+  font-family: Vazir;
+}
+
+main {
+  margin-top: 20px;
+}
+
+.container {
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+button {
+  border: none;
+  background: none;
+}
+
+header .content {
+  display: flex;
+  justify-content: space-between;
+  align-self: center;
+  padding: 40px 0;
+  position: relative;
+}
+
+header .content nav {
+  display: flex;
+  gap: 30px;
+}
+
+header .content nav a {
+  font-weight: 700;
+  font-size: 18px;
+  color: #3e4045;
+}
+
+header .content nav a.active {
+  color: #0077ba;
+}
+header .content .search-btn {
+  cursor: pointer;
+}
+header .content .hamburger {
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: none;
+}
+
+header .content .hamburger .line {
+  display: block;
+  width: 40px;
+  height: 5px;
+  border-radius: 40px;
+  background-color: blue;
+}
+
+main .cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+main .cards .card {
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  box-shadow: 0px 1px 25px rgba(215, 215, 215, 0.25);
+  border-radius: 30px;
+  padding: 18px 16px;
+}
+
+main .cards .card .image-link {
+  display: block;
+  margin-bottom: 18px;
+  /* width: 100%;
+   */
+}
+
+main .cards .card .image-link .realstate-img {
+  display: block;
+  border-radius: 30px;
+  width: 100%;
+}
+
+main .cards .card .title a {
+  font-weight: 600;
+  font-size: 22px;
+  color: #303030;
+}
+
+main .cards .card .information {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+  margin-bottom: 14px;
+  font-weight: 700;
+  font-size: 18px;
+  color: #262727;
+}
+
+main .cards .card .information .city {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+main .cards .card .desc {
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 26px;
+  text-align: right;
+  color: #747373;
+  height: 80px;
+  overflow: hidden;
+}
+
+.footer-right h2 {
+  color: #254be4;
+}
+
+.footer {
+  font-family: Vazir;
+  width: 90%;
+  margin: 80px auto 0;
+  padding: 85px 5% 55px;
+  background-color: #f3f7ff;
+  border-radius: 50px 50px 0 0;
+  box-sizing: border-box;
+  direction: rtl;
+}
+
+footer .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.footer-right,
+.address,
+.footer-left {
+  width: calc(33% - 31px);
+}
+
+.footer-left {
+  text-align: center;
+}
+
+.footer-left img {
+  margin-top: 50px;
+}
+
+.footer-left a {
+  margin: 10px;
+  gap: 50px;
+}
+
+.footer-bottom {
+  width: 100%;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.footer-bottom a {
+  color: #254be4;
+}
+
+@media (max-width: 1366px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    max-width: 768px;
+  }
+
+  main .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer {
+    width: 100%;
+    padding-right: unset;
+    padding-left: unset;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 425px;
+  }
+
+  header .content nav {
+    display: none;
+  }
+
+  header .content .search-btn {
+    display: none;
+  }
+
+  header .content .hamburger {
+    display: flex;
+  }
+
+  main .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-right,
+  .footer-left,
+  .address {
+    width: 100%;
+  }
+}
+
+@media (max-width: 425px) {
+  .container {
+    max-width: 320px;
+  }
+    main .cards .card {
+    padding: 12px;
+  }
+    main .cards .card .title a {
+    font-size: 18px;
+  }
+  main .cards .card .information {
+    font-size: 16px;
+    margin: 10px 0;
+  }
+  main .cards .card .desc {
+    text-align: justify;
+  }
+}
+
+/* 
+
+
+@media (max-width: 425px) {
+  .container {
+    max-width: 320px;
+    padding: 0 12px;
+  }
+
+
+
+
+  
+} */
+
+/* @media (max-width: 1366px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    max-width: 768px;
+  }
+  main .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 425px;
+  }
+  main .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 425px) {
+  .container {
+    max-width: 320px;
+    padding: 0 12px;
+  }
+} */
